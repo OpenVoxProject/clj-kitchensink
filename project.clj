@@ -21,8 +21,8 @@
                          
                          [cheshire "6.2.1"]
                          [clj-commons/fs "1.6.312"]
-                         [digest "1.4.10"]
                          [org.apache.commons/commons-compress "1.28.0"]
+                         [org.clj-commons/digest "1.4.10"]
                          [org.ini4j/ini4j "0.5.4"]
                          [org.tcrawley/dynapath "1.1.0"]
                          [slingshot "0.12.2"]]
